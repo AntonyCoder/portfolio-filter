@@ -1,0 +1,19 @@
+.toolbar-wrapper{
+    display: flex;
+    gap: 5px;
+}
+
+.toolbar-item{
+    background-color: #fff;
+    border: 1px solid black;
+
+    font-size: 14px;
+
+    padding: 10px 15px;
+}
+
+.toolbar-item.active, .toolbar-item:hover{
+    background-color: grey;
+    color: #fff;
+    cursor: pointer;
+}

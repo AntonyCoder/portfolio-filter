@@ -1,0 +1,11 @@
+.projects-wrapper {
+    column-count: 3;
+    /* количество колонок */
+    column-gap: 16px;
+}
+
+.project-image {
+    width: 100%;
+    margin-bottom: 16px;
+    display: block;
+}
